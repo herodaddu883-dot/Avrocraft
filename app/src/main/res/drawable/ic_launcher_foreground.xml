@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glowing background ring -->
+    <path
+        android:fillColor="#3300E5FF"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <path
+        android:fillColor="#11FF1744"
+        android:pathData="M54,54m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0" />
+    <!-- Outer Neon Ring -->
+    <path
+        android:strokeColor="#FF1744"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Sword Left-to-Right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,78 L34,74 L78,30 L80,32 L36,80 Z" />
+    <path
+        android:fillColor="#FF1744"
+        android:pathData="M26,82 L34,74 L30,70 L22,78 Z" />
+    <!-- Sword Right-to-Left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,78 L74,74 L30,30 L32,28 L80,74 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M82,82 L74,74 L70,70 L78,82 Z" />
+    <!-- Center glowing cross flare -->
+    <path
+        android:fillColor="#FFFFEA00"
+        android:pathData="M54,42 L56,52 L66,54 L56,56 L54,66 L52,56 L42,54 L52,52 Z" />
+</vector>

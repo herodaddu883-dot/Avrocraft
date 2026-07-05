@@ -1,0 +1,6 @@
+{
+  "name": "Anime Battle",
+  "description": "An interactive 2D anime side-scrolling fighting game featuring legendary characters, custom moves, transformations, and intense arena combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
